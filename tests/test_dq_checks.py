@@ -4,7 +4,6 @@ import pytest
 
 from dq_checks import build_quality_summary, profile_data, run_checks
 
-
 @pytest.fixture
 def clean_shots():
     return pd.DataFrame({
