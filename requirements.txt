@@ -6,3 +6,5 @@ streamlit
 plotly
 numpy
 snowflake-snowpark-python
+pytest
+pytest-cov
